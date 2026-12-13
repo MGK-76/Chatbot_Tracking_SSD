@@ -1,4 +1,3 @@
-
 import csv
 import threading
 import sys
@@ -8,12 +7,14 @@ from urllib.parse import urlsplit
 
 from playwright.sync_api import sync_playwright
 
-# Find the project root: Maus Testing/
+# Find project root: Maus Testing/
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from matcher.tracker_matcher import load_reference, match_domain
 
+
+# Configuration
 OUTPUT_FILE = (
     PROJECT_ROOT
     / "data"
@@ -22,6 +23,7 @@ OUTPUT_FILE = (
 )
 
 START_URL = "https://manus.im"
+DEBUG_URL = "http://127.0.0.1:9222"
 
 requests_captured = []
 seen_requests = set()
@@ -73,22 +75,52 @@ def main():
 
     print("Project root:", PROJECT_ROOT)
     print("Reference domains loaded:", len(reference))
-    print("Opening Manus. Log in manually if needed.")
+    print("Connecting to existing Chromium...")
 
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(headless=False)
+
+        # Attach to manually launched Chromium
+        browser = playwright.chromium.connect_over_cdp(DEBUG_URL)
 
         try:
-            page = browser.new_page()
-            page.on("request", capture_request)
+            contexts = browser.contexts
 
-            page.goto(
-                START_URL,
-                wait_until="domcontentloaded",
-                timeout=60000,
+            if not contexts:
+                raise RuntimeError(
+                    "No browser context found in Chromium."
+                )
+
+            context = contexts[0]
+
+            # Capture requests across all tabs in this context
+            context.on("request", capture_request)
+
+            pages = context.pages
+
+            # Find an existing Manus tab
+            page = next(
+                (p for p in pages if "manus.im" in p.url),
+                None,
             )
 
-            print("Capture active. Use the browser normally.")
+            if page is None:
+                if pages:
+                    page = pages[0]
+                else:
+                    page = context.new_page()
+
+                page.goto(
+                    START_URL,
+                    wait_until="domcontentloaded",
+                    timeout=60000,
+                )
+
+            page.bring_to_front()
+
+            print("\nConnected successfully.")
+            print("Current page:", page.url)
+            print("Capture is active.")
+            print("Use Chromium normally to interact with Manus.")
             print("Return to this terminal and press Enter to stop.")
 
             threading.Thread(
@@ -100,8 +132,11 @@ def main():
                 page.wait_for_timeout(250)
 
         finally:
-            browser.close()
+            # Disconnect Playwright without explicitly closing
+            # the manually launched Chromium browser.
+            pass
 
+    # Export captured requests
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
 
     fields = [
@@ -128,6 +163,7 @@ def main():
         row["match_status"] == "matched"
         for row in requests_captured
     )
+
     unmatched = sum(
         row["match_status"] == "unmatched"
         for row in requests_captured

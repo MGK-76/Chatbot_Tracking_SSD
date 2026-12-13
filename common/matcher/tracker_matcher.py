@@ -3,10 +3,10 @@ import csv
 from pathlib import Path
 from collections import defaultdict
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+COMMON_DIR = Path(__file__).resolve().parent.parent
+
 REFERENCE_FILE = (
-    PROJECT_ROOT
-    / "data"
+    COMMON_DIR
     / "reference_lists"
     / "combined_tracker_reference.csv"
 )

@@ -1,0 +1,6 @@
+domain,method,resource_type,Requests
+api.manus.im,GET,fetch,2
+api.manus.im,GET,image,6
+api.manus.im,POST,fetch,9
+api.manus.im,POST,ping,1
+sentry.prod.ops.butterfly-effect.dev,POST,fetch,1
