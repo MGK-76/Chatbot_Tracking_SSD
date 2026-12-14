@@ -12,11 +12,9 @@ from playwright.sync_api import sync_playwright
 PROJECT_ROOT = Path(__file__).resolve().parents[4]
 EXPERIMENT_DIR = Path(__file__).resolve().parents[1]
 
-# Import shared tracker matcher
-sys.path.insert(0, str(PROJECT_ROOT / "common"))
+sys.path.insert(0, str(PROJECT_ROOT))
 
-from matcher.tracker_matcher import load_reference, match_domain
-
+from common.matcher.tracker_matcher import load_reference, match_domain
 
 # Configuration
 OUTPUT_FILE = (
