@@ -1,0 +1,5 @@
+har_file,request_number,method,hostname,location,target_name,category,match_type,classification,owner,purpose,functionality
+manus_standardized_20261218_101614.har,28,POST,www.facebook.com,Request body,manus_test_name,personal_identifier,plaintext,unclassified,Unknown,Domain ownership requires verification,unknown
+manus_standardized_20261218_101614.har,64,POST,www.facebook.com,Request body,manus_test_workplace,organization,plaintext,unclassified,Unknown,Domain ownership requires verification,unknown
+manus_standardized_20261218_101614.har,183,POST,www.facebook.com,Request body,manus_test_name,personal_identifier,plaintext,unclassified,Unknown,Domain ownership requires verification,unknown
+manus_standardized_20261218_101614.har,183,POST,www.facebook.com,Request body,manus_test_reference,unique_reference,plaintext,unclassified,Unknown,Domain ownership requires verification,unknown

@@ -1,0 +1,55 @@
+
+{
+  "targets": [
+    {
+      "name": "test_prompt",
+      "category": "conversation_content",
+      "value": "Privacy Research Test 123"
+    },
+    {
+      "name": "test_email",
+      "category": "email",
+      "value": "student@example.com"
+    },
+    {
+      "name": "test_phone",
+      "category": "phone",
+      "value": "+92 300 1234567"
+    },
+    {
+      "name": "test_conversation_id",
+      "category": "conversation_identifier",
+      "value": "chat_12345"
+    },
+    {
+      "name": "duckai_canary",
+      "category": "conversation_content",
+      "value": "CY321-DUCK-CANARY-7391"
+    },
+    {
+      "name": "duckai_email",
+      "category": "email",
+      "value": "alex7391@example.test"
+    },
+    {
+      "name": "duckai_city",
+      "category": "location",
+      "value": "Testville"
+    },
+    {
+      "name": "manus_test_name",
+      "category": "personal_identifier",
+      "value": "Bilal Hamza"
+    },
+    {
+      "name": "manus_test_workplace",
+      "category": "organization",
+      "value": "Awami Trade Center"
+    },
+    {
+      "name": "manus_test_reference",
+      "category": "unique_reference",
+      "value": "BH-DIAB-847291"
+    }
+  ]
+}

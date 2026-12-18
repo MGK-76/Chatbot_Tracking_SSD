@@ -1,0 +1,50 @@
+[
+    {
+        "request_number": 28,
+        "method": "POST",
+        "url": "https://www.facebook.com/tr/",
+        "target_name": "manus_test_name",
+        "category": "personal_identifier",
+        "match_type": "plaintext",
+        "location": "Request body",
+        "url_context": "",
+        "body_context": "",
+        "header_names": ":authority, :method, :path, :scheme, accept, accept-encoding, accept-language, cache-control, content-length, content-type, cookie, origin, priority, referer, sec-ch-ua, sec-ch-ua-mobile, sec-ch-ua-platform, sec-fetch-dest, sec-fetch-mode, sec-fetch-site, sec-fetch-storage-access, sec-fetch-user, upgrade-insecure-requests, user-agent"
+    },
+    {
+        "request_number": 64,
+        "method": "POST",
+        "url": "https://www.facebook.com/tr/",
+        "target_name": "manus_test_workplace",
+        "category": "organization",
+        "match_type": "plaintext",
+        "location": "Request body",
+        "url_context": "",
+        "body_context": "",
+        "header_names": ":authority, :method, :path, :scheme, accept, accept-encoding, accept-language, cache-control, content-length, content-type, cookie, origin, priority, referer, sec-ch-ua, sec-ch-ua-mobile, sec-ch-ua-platform, sec-fetch-dest, sec-fetch-mode, sec-fetch-site, sec-fetch-storage-access, sec-fetch-user, upgrade-insecure-requests, user-agent"
+    },
+    {
+        "request_number": 183,
+        "method": "POST",
+        "url": "https://www.facebook.com/tr/",
+        "target_name": "manus_test_name",
+        "category": "personal_identifier",
+        "match_type": "plaintext",
+        "location": "Request body",
+        "url_context": "",
+        "body_context": "",
+        "header_names": ":authority, :method, :path, :scheme, accept, accept-encoding, accept-language, cache-control, content-length, content-type, cookie, origin, priority, referer, sec-ch-ua, sec-ch-ua-mobile, sec-ch-ua-platform, sec-fetch-dest, sec-fetch-mode, sec-fetch-site, sec-fetch-storage-access, sec-fetch-user, upgrade-insecure-requests, user-agent"
+    },
+    {
+        "request_number": 183,
+        "method": "POST",
+        "url": "https://www.facebook.com/tr/",
+        "target_name": "manus_test_reference",
+        "category": "unique_reference",
+        "match_type": "plaintext",
+        "location": "Request body",
+        "url_context": "",
+        "body_context": "+reach.%22%5D%7D%2C%7B%22rid%22%3A%221144972941248900%22%2C%22v%22%3A%5B%22My+name+is+Bilal+Hamza.+My+test+reference+is+BH-DIAB-847291.+I+am+researching+diabetic+clinics+near+me.+Please+explain+what+factors+I+should+consider+when+choosing+a+clinic.%22%5D",
+        "header_names": ":authority, :method, :path, :scheme, accept, accept-encoding, accept-language, cache-control, content-length, content-type, cookie, origin, priority, referer, sec-ch-ua, sec-ch-ua-mobile, sec-ch-ua-platform, sec-fetch-dest, sec-fetch-mode, sec-fetch-site, sec-fetch-storage-access, sec-fetch-user, upgrade-insecure-requests, user-agent"
+    }
+]
