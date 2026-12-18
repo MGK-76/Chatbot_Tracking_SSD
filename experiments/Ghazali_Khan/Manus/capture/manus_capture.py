@@ -7,18 +7,19 @@ from urllib.parse import urlsplit
 
 from playwright.sync_api import sync_playwright
 
-# Find project root: Maus Testing/
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+# Project paths
+# This file: <root>/experiments/Ghazali_Khan/Manus/capture/manus_capture.py
+PROJECT_ROOT = Path(__file__).resolve().parents[4]
+EXPERIMENT_DIR = Path(__file__).resolve().parents[1]
+
 sys.path.insert(0, str(PROJECT_ROOT))
 
-from matcher.tracker_matcher import load_reference, match_domain
-
+from common.matcher.tracker_matcher import load_reference, match_domain
 
 # Configuration
 OUTPUT_FILE = (
-    PROJECT_ROOT
+    EXPERIMENT_DIR
     / "data"
-    / "observed_traffic"
     / "manus_requests.csv"
 )
 
@@ -74,6 +75,7 @@ def main():
         stop_event.set()
 
     print("Project root:", PROJECT_ROOT)
+    print("Experiment directory:", EXPERIMENT_DIR)
     print("Reference domains loaded:", len(reference))
     print("Connecting to existing Chromium...")
 
@@ -104,10 +106,9 @@ def main():
             )
 
             if page is None:
-                if pages:
-                    page = pages[0]
-                else:
-                    page = context.new_page()
+                # Open a new tab instead of navigating away
+                # from whatever is open in the first tab.
+                page = context.new_page()
 
                 page.goto(
                     START_URL,
@@ -132,8 +133,7 @@ def main():
                 page.wait_for_timeout(250)
 
         finally:
-            # Disconnect Playwright without explicitly closing
-            # the manually launched Chromium browser.
+            # Disconnect Playwright without closing Chromium.
             pass
 
     # Export captured requests
