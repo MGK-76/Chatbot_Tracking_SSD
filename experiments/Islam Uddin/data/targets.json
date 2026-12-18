@@ -1,0 +1,79 @@
+{
+  "targets": [
+    {
+      "name": "test_prompt",
+      "category": "conversation_content",
+      "value": "Privacy Research Test 123"
+    },
+    {
+      "name": "test_email",
+      "category": "email",
+      "value": "student@example.com"
+    },
+    {
+      "name": "test_phone",
+      "category": "phone",
+      "value": "+92 300 1234567"
+    },
+    {
+      "name": "test_conversation_id",
+      "category": "conversation_identifier",
+      "value": "chat_12345"
+    },
+    {
+      "name": "duckai_canary",
+      "category": "conversation_content",
+      "value": "CY321-DUCK-CANARY-7391"
+    },
+    {
+      "name": "duckai_email",
+      "category": "email",
+      "value": "alex7391@example.test"
+    },
+    {
+      "name": "duckai_city",
+      "category": "location",
+      "value": "Testville"
+    },
+    {
+      "name": "gemini_full_name",
+      "category": "personal_information",
+      "value": "Bilal Hamza Khan"
+    },
+    {
+      "name": "gemini_short_name",
+      "category": "personal_information",
+      "value": "Bilal Hamza"
+    },
+    {
+      "name": "gemini_email",
+      "category": "email",
+      "value": "securesoftwaredesign123@gmail.com"
+    },
+    {
+      "name": "gemini_phone",
+      "category": "phone",
+      "value": "03098765432"
+    },
+    {
+      "name": "gemini_city",
+      "category": "location",
+      "value": "Islamabad"
+    },
+    {
+      "name": "gemini_workplace",
+      "category": "location",
+      "value": "Awami Trade Center"
+    },
+    {
+      "name": "gemini_park",
+      "category": "location",
+      "value": "F-9 Fatimah Jinnah Park"
+    },
+    {
+      "name": "gemini_test_reference",
+      "category": "conversation_identifier",
+      "value": "BH-DIAB-847291"
+    }
+  ]
+}
