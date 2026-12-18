@@ -1,0 +1,26 @@
+{
+  "domains": {
+    "selenium.dev": {"owner": "Selenium", "purpose": "Test website", "functionality": "other"},
+    "plausible.io": {"owner": "Plausible Analytics", "purpose": "Website analytics service", "functionality": "analytics"},
+    "anthropic.com": {"owner": "Anthropic", "purpose": "Anthropic platform infrastructure and resources", "functionality": "other"},
+    "claude.ai": {"owner": "Anthropic", "purpose": "Claude chatbot platform", "functionality": "other"},
+    "duck.ai": {"owner": "Duck Duck Go, Inc.", "purpose": "Duck.ai chatbot service", "functionality": "other"},
+    "duckduckgo.com": {"owner": "Duck Duck Go, Inc.", "purpose": "DuckDuckGo-owned services; specific subdomain purpose requires verification", "functionality": "unknown"},
+    "google.com": {"owner": "Google", "purpose": "Google services; specific endpoint purpose requires verification", "functionality": "unknown"},
+    "google.com.pk": {"owner": "Google", "purpose": "Google regional services", "functionality": "other"},
+    "googleapis.com": {"owner": "Google", "purpose": "Google API infrastructure and services", "functionality": "other"},
+    "googleusercontent.com": {"owner": "Google", "purpose": "Google-hosted application content", "functionality": "other"},
+    "gstatic.com": {"owner": "Google", "purpose": "Google static resources", "functionality": "other"},
+    "google-analytics.com": {"owner": "Google", "purpose": "Google Analytics service", "functionality": "analytics"},
+    "googleadservices.com": {"owner": "Google", "purpose": "Google advertising service", "functionality": "advertising"},
+    "doubleclick.net": {"owner": "Google", "purpose": "Google advertising and measurement service", "functionality": "advertising"},
+    "googletagmanager.com": {"owner": "Google", "purpose": "Google tag management service", "functionality": "analytics"},
+    "googlesyndication.com": {"owner": "Google", "purpose": "Google advertising service", "functionality": "advertising"}
+  },
+  "platforms": {
+    "claude": {"platform_name": "Claude", "landing_url": "https://claude.ai", "owner": "Anthropic"},
+    "duckai": {"platform_name": "Duck.ai", "landing_url": "https://duck.ai", "owner": "Duck Duck Go, Inc."},
+    "gemini": {"platform_name": "Gemini", "landing_url": "https://gemini.google.com", "owner": "Google"},
+    "selenium_test": {"platform_name": "Selenium Test Website", "landing_url": "https://selenium.dev", "owner": "Selenium"}
+  }
+}
