@@ -1,0 +1,6 @@
+turn,generic_events,body_bytes,first_token_timing_count,first_token_timing_median,last_token_timing_count,last_token_timing_median,has_text_pasted_true_count,used_reasoning_true_count,user_requested_web_search_true_count,user_requested_image_generation_true_count,model_switched_true_count
+1,0,0,0,,0,,0,0,0,0,0
+2,2,1717,1,1177,1,1296,0,0,0,0,0
+3,2,1702,2,1008.0,2,1070.0,0,0,0,0,0
+4,1,852,1,1477,1,2545,0,0,0,0,0
+5,1,851,1,849,1,1411,0,0,0,0,0

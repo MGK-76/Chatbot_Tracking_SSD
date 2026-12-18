@@ -1,0 +1,14 @@
+{
+    "har_file": "claude_memory_recall_manual.har",
+    "total_requests": 4,
+    "requests_with_matches": 1,
+    "ownership_counts": {
+        "first_party_anthropic": 4
+    },
+    "matched_hosts": {
+        "claude.ai": 1
+    },
+    "matched_categories": {
+        "identifier_in_user_question": 1
+    }
+}

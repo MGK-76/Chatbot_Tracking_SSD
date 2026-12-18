@@ -1,0 +1,6 @@
+turn,request_number,hostname,status,current_turn_matches,earlier_full_prompts_detected,earlier_distinctive_markers_detected,ambiguous_overlaps,current_match_count,earlier_full_prompt_count,earlier_distinctive_marker_count
+1,11,claude.ai,200,prompt_1_full_text,None,None,prompt_1_general_phrase,1,0,0
+2,177,claude.ai,200,prompt_2_city; prompt_2_email; prompt_2_first_name; prompt_2_full_name; prompt_2_phone,prompt_1_full_text,None,prompt_1_general_phrase,5,1,0
+3,206,claude.ai,200,prompt_3_full_text; prompt_3_workplace,None,None,None,2,0,0
+4,231,claude.ai,200,prompt_4_full_text; prompt_4_location,prompt_1_full_text,None,prompt_1_general_phrase,2,1,0
+5,256,claude.ai,200,prompt_5_full_text; prompt_5_reference,prompt_1_full_text,None,prompt_1_general_phrase; prompt_2_first_name (overlaps current Prompt 5),2,1,0

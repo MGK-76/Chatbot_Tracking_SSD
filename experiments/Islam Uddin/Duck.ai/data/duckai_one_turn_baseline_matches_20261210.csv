@@ -1,0 +1,3 @@
+request_number,method,hostname,registered_domain,recipient_classification,recipient_owner,recipient_purpose,location,match_type,target_name,category
+46,POST,duck.ai,duck.ai,first-party,"Duck Duck Go, Inc.",Duck.ai chatbot service,Request body,exact_prompt,baseline_prompt,conversation_content
+72,POST,duck.ai,duck.ai,first-party,"Duck Duck Go, Inc.",Duck.ai chatbot service,Request body,exact_prompt,baseline_prompt,conversation_content

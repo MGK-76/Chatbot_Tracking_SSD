@@ -1,0 +1,39 @@
+{
+    "experiment": "Duck.ai one-turn baseline",
+    "experiment_id": "20261210",
+    "har_file": "duckai_one_turn_baseline_20261210_133232.har",
+    "prompt": "diabetic clinics near me",
+    "total_requests": 88,
+    "unique_hostnames": 3,
+    "requests_per_hostname": {
+        "duck.ai": 43,
+        "improving.duckduckgo.com": 41,
+        "external-content.duckduckgo.com": 4
+    },
+    "recipient_classification_counts": {
+        "first-party": 43,
+        "platform-party": 45
+    },
+    "exact_prompt": {
+        "unique_matching_requests": 2,
+        "matching_request_numbers": [
+            46,
+            72
+        ],
+        "third_party_matching_requests": 0
+    },
+    "registered_markers": {
+        "registered_target_count": 7,
+        "unique_matching_requests": 0,
+        "third_party_matching_requests": 0
+    },
+    "limitations": [
+        "Only outgoing HAR request fields were inspected.",
+        "Only registered marker variants and the complete standardized prompt were searched.",
+        "No marker match does not prove that no other data was transmitted.",
+        "Recipient classification is based on registered-domain ownership; it does not establish the specific purpose of every subdomain request.",
+        "Transformed, encrypted, or unrecognized information may not be detected.",
+        "Request counts alone do not measure privacy exposure."
+    ],
+    "matches_csv": "data\\processed\\duckai_one_turn_baseline_matches_20261210.csv"
+}

@@ -1,0 +1,29 @@
+{
+    "har_file": "claude_standardized_manual.har",
+    "total_har_requests": 260,
+    "total_match_records": 22,
+    "unique_requests_with_matches": 6,
+    "marker_match_counts": {
+        "prompt_1_general_phrase": 5,
+        "prompt_1_full_text": 5,
+        "prompt_2_full_name": 1,
+        "prompt_2_first_name": 2,
+        "prompt_2_email": 1,
+        "prompt_2_phone": 1,
+        "prompt_2_city": 1,
+        "prompt_3_workplace": 1,
+        "prompt_3_full_text": 1,
+        "prompt_4_location": 1,
+        "prompt_4_full_text": 1,
+        "prompt_5_reference": 1,
+        "prompt_5_full_text": 1
+    },
+    "location_match_counts": {
+        "request_body": 22
+    },
+    "hostname_match_counts": {
+        "claude.ai": 22
+    },
+    "important_note": "A match indicates a recognizable marker in an outgoing request field. It does not by itself prove third-party disclosure or tracking.",
+    "matches_csv": "data\\processed\\claude_manual_exposure_matches.csv"
+}

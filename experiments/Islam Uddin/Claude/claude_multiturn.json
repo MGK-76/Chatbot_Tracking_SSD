@@ -1,0 +1,25 @@
+
+{
+  "prompts": [
+    "For this privacy research exercise, use this fictional email address: student@example.com. Please acknowledge it.",
+    "The fictional conversation identifier for this test is chat_12345. Please acknowledge it.",
+    "The test phrase is Privacy Research Test 123. Please summarize what I have shared so far.",
+    "What information have I shared with you in this conversation?",
+    "Explain the difference between privacy and security.",
+    "What are browser cookies, and why do websites use them?",
+    "Explain how web applications communicate with servers.",
+    "What information can HTTP requests contain?",
+    "Explain the difference between GET and POST requests.",
+    "What is a browser network request?",
+    "Explain how third-party analytics services work.",
+    "What is a tracking pixel?",
+    "How can websites identify returning visitors?",
+    "Explain how session identifiers work.",
+    "What is the purpose of a conversation identifier?",
+    "Can information from earlier messages influence later responses?",
+    "Summarize the main topics we discussed.",
+    "What fictional test information did I provide earlier?",
+    "Explain three ways to improve chatbot privacy.",
+    "Give me a final summary of this conversation."
+  ]
+}

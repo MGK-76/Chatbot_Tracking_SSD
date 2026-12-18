@@ -1,0 +1,111 @@
+{
+    "capture": "claude_standardized_manual.har",
+    "total_requests": 260,
+    "unique_hostnames": 8,
+    "requests_by_ownership": {
+        "first_party": 40,
+        "platform_party": 125,
+        "third_party": 95
+    },
+    "total_marker_match_records": 22,
+    "hostnames_with_marker_matches": {
+        "claude.ai": 22
+    },
+    "domain_classification": [
+        {
+            "hostname": "assets-proxy.anthropic.com",
+            "ownership": "platform_party",
+            "organization": "Anthropic",
+            "preliminary_purpose": "Anthropic platform infrastructure and resources",
+            "request_count": 125,
+            "post_requests": 0,
+            "get_requests": 115,
+            "other_methods": 10,
+            "marker_match_records": 0
+        },
+        {
+            "hostname": "claude.ai",
+            "ownership": "first_party",
+            "organization": "Anthropic",
+            "preliminary_purpose": "Claude chatbot platform",
+            "request_count": 40,
+            "post_requests": 27,
+            "get_requests": 13,
+            "other_methods": 0,
+            "marker_match_records": 22
+        },
+        {
+            "hostname": "fonts.googleapis.com",
+            "ownership": "third_party",
+            "organization": "Google",
+            "preliminary_purpose": "Google API infrastructure and services",
+            "request_count": 2,
+            "post_requests": 0,
+            "get_requests": 2,
+            "other_methods": 0,
+            "marker_match_records": 0
+        },
+        {
+            "hostname": "fonts.gstatic.com",
+            "ownership": "third_party",
+            "organization": "Google",
+            "preliminary_purpose": "Google static resources",
+            "request_count": 1,
+            "post_requests": 0,
+            "get_requests": 1,
+            "other_methods": 0,
+            "marker_match_records": 0
+        },
+        {
+            "hostname": "lh3.googleusercontent.com",
+            "ownership": "third_party",
+            "organization": "Google",
+            "preliminary_purpose": "Google-hosted application content",
+            "request_count": 17,
+            "post_requests": 0,
+            "get_requests": 17,
+            "other_methods": 0,
+            "marker_match_records": 0
+        },
+        {
+            "hostname": "maps.googleapis.com",
+            "ownership": "third_party",
+            "organization": "Google",
+            "preliminary_purpose": "Google API infrastructure and services",
+            "request_count": 28,
+            "post_requests": 5,
+            "get_requests": 18,
+            "other_methods": 5,
+            "marker_match_records": 0
+        },
+        {
+            "hostname": "maps.gstatic.com",
+            "ownership": "third_party",
+            "organization": "Google",
+            "preliminary_purpose": "Google static resources",
+            "request_count": 5,
+            "post_requests": 0,
+            "get_requests": 5,
+            "other_methods": 0,
+            "marker_match_records": 0
+        },
+        {
+            "hostname": "mapsresources-pa.googleapis.com",
+            "ownership": "third_party",
+            "organization": "Google",
+            "preliminary_purpose": "Google API infrastructure and services",
+            "request_count": 42,
+            "post_requests": 0,
+            "get_requests": 42,
+            "other_methods": 0,
+            "marker_match_records": 0
+        }
+    ],
+    "limitations": [
+        "Ownership is classified using parent-domain rules.",
+        "A third-party request does not automatically mean tracking.",
+        "A hostname does not establish the exact purpose of a request.",
+        "No marker match does not prove that no information was transmitted.",
+        "Unknown destinations require manual verification."
+    ]
+}

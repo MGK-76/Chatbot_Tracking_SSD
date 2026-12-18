@@ -1,0 +1,4 @@
+hostname,registered_domain,ownership_classification,destination_classification,recipient_owner,recipient_purpose,request_count,matched_request_count,match_record_count,methods,matched_categories,original_recipient_classifications
+duck.ai,duck.ai,first-party,first_party_platform,"Duck Duck Go, Inc.",Duck.ai chatbot service,48,6,14,GET;POST,conversation_content;email;location,unclassified
+external-content.duckduckgo.com,duckduckgo.com,platform-party,platform_party,"Duck Duck Go, Inc.",DuckDuckGo-owned services; specific subdomain purpose requires verification,1,0,0,GET,,
+improving.duckduckgo.com,duckduckgo.com,platform-party,platform_party,"Duck Duck Go, Inc.",DuckDuckGo-owned services; specific subdomain purpose requires verification,68,0,0,POST,,

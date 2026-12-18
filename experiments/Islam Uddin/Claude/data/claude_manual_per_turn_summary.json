@@ -1,0 +1,18 @@
+{
+    "capture": "claude_standardized_manual.har",
+    "completion_requests": {
+        "1": 11,
+        "2": 177,
+        "3": 206,
+        "4": 231,
+        "5": 256
+    },
+    "turns_in_report": 5,
+    "total_current_match_labels": 12,
+    "total_earlier_full_prompt_matches": 3,
+    "total_earlier_distinctive_marker_matches": 0,
+    "non_completion_match_records": 2,
+    "interpretation": "Recognizable text was detected in outgoing request fields. Earlier full-prompt matches indicate conversation-context transmission to the Claude platform. They do not establish persistent memory or third-party disclosure. Absence of a marker does not prove absence of retained information.",
+    "report_file": "data\\processed\\claude_manual_per_turn_exposure.csv",
+    "non_completion_file": "data\\processed\\claude_manual_non_completion_matches.csv"
+}

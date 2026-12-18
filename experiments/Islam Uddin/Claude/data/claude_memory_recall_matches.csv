@@ -1,0 +1,2 @@
+request_number,timestamp,method,hostname,ownership,status,matched_categories
+2,2026-12-06T05:32:38.222Z,POST,claude.ai,first_party_anthropic,200,identifier_in_user_question

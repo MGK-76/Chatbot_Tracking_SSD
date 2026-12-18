@@ -1,0 +1,9 @@
+hostname,ownership,organization,preliminary_purpose,request_count,post_requests,get_requests,other_methods,marker_match_records
+assets-proxy.anthropic.com,platform_party,Anthropic,Anthropic platform infrastructure and resources,125,0,115,10,0
+claude.ai,first_party,Anthropic,Claude chatbot platform,40,27,13,0,22
+fonts.googleapis.com,third_party,Google,Google API infrastructure and services,2,0,2,0,0
+fonts.gstatic.com,third_party,Google,Google static resources,1,0,1,0,0
+lh3.googleusercontent.com,third_party,Google,Google-hosted application content,17,0,17,0,0
+maps.googleapis.com,third_party,Google,Google API infrastructure and services,28,5,18,5,0
+maps.gstatic.com,third_party,Google,Google static resources,5,0,5,0,0
+mapsresources-pa.googleapis.com,third_party,Google,Google API infrastructure and services,42,0,42,0,0

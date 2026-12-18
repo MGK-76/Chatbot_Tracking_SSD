@@ -1,0 +1,6 @@
+turn,match_records,matched_request_count,matched_categories,third_party_match_records
+1,0,0,,0
+2,2,2,conversation_content,0
+3,6,2,conversation_content;email;location,0
+4,3,1,conversation_content;email;location,0
+5,3,1,conversation_content;email;location,0

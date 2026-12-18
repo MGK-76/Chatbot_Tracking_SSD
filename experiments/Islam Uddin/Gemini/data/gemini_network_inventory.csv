@@ -1,0 +1,19 @@
+hostname,classification,owner,purpose,request_count,request_body_count,methods,statuses,request_body_mime_types,response_mime_types,resource_types,first_seen,last_seen
+maps.googleapis.com,platform-party,Google,Google API infrastructure and services,114,12,GET; OPTIONS; POST,200,application/json+protobuf,application/json; application/json+protobuf; image/png; image/webp; text/html; text/javascript,image; preflight; script; xhr,2026-12-07T04:21:11.197Z,2026-12-07T04:23:51.387Z
+play.google.com,platform-party,Google,Google platform services,109,84,OPTIONS; POST,200,application/binary; text/plain;charset=UTF-8,text/plain,fetch; ping; preflight,2026-12-07T04:21:05.746Z,2026-12-07T04:24:30.439Z
+gemini.google.com,first-party,Google,Gemini chatbot application,48,48,POST,200,application/x-www-form-urlencoded;charset=utf-8,application/json,fetch,2026-12-07T04:21:07.590Z,2026-12-07T04:24:12.443Z
+lh3.googleusercontent.com,platform-party,Google,Google-hosted application content,47,0,GET,200,,image/jpeg; image/png,image,2026-12-07T04:21:11.397Z,2026-12-07T04:23:55.118Z
+geminiweb-pa.clients6.google.com,platform-party,Google,Google platform services,30,20,GET; POST,200,application/x-www-form-urlencoded,text/plain,ping; xhr,2026-12-07T04:21:05.730Z,2026-12-07T04:24:11.819Z
+gemini.gstatic.com,platform-party,Google,Google static resources,18,0,GET,200,,application/json; text/javascript,script; xhr,2026-12-07T04:21:07.484Z,2026-12-07T04:24:06.435Z
+www.google.com,platform-party,Google,Google platform services,15,0,POST,200; 302,,text/html,fetch,2026-12-07T04:21:07.225Z,2026-12-07T04:24:04.866Z
+www.google.com.pk,platform-party,Google,Google regional platform services,13,0,GET,200,,image/gif; text/html,fetch; image,2026-12-07T04:21:07.230Z,2026-12-07T04:24:05.354Z
+www.google-analytics.com,third-party,Google,Analytics service,11,2,POST,204,text/plain;charset=UTF-8,text/plain,fetch,2026-12-07T04:21:07.209Z,2026-12-07T04:24:04.295Z
+www.googleadservices.com,third-party,Google,Advertising service,10,0,GET,200,,application/json,fetch,2026-12-07T04:21:07.885Z,2026-12-07T04:24:04.318Z
+googleads.g.doubleclick.net,third-party,Google,Advertising and measurement service,10,0,POST,,,x-unknown,fetch,2026-12-07T04:21:08.215Z,2026-12-07T04:24:04.643Z
+fonts.gstatic.com,platform-party,Google,Google static resources,7,0,GET,200,,font/woff2,font,2026-12-07T04:21:13.001Z,2026-12-07T04:23:54.989Z
+analytics.google.com,platform-party,Google,Google platform services,5,0,POST,204,,text/plain,fetch,2026-12-07T04:21:07.229Z,2026-12-07T04:24:04.302Z
+maps.gstatic.com,platform-party,Google,Google static resources,4,0,GET,200,,image/bmp; image/png,image,2026-12-07T04:21:12.594Z,2026-12-07T04:21:15.033Z
+signaler-pa.clients6.google.com,platform-party,Google,Google platform services,3,1,OPTIONS; POST,200,application/json+protobuf,application/json+protobuf; text/html,preflight; xhr,2026-12-07T04:22:25.038Z,2026-12-07T04:23:01.082Z
+www.googletagmanager.com,third-party,Google,Tag management service,2,0,GET,200,,application/javascript,script,2026-12-07T04:21:07.202Z,2026-12-07T04:21:07.204Z
+www.gstatic.com,platform-party,Google,Google static resources,2,0,GET,200,,image/png,image,2026-12-07T04:21:09.742Z,2026-12-07T04:21:11.398Z
+fonts.googleapis.com,platform-party,Google,Google API infrastructure and services,2,0,GET,200,,text/css,stylesheet,2026-12-07T04:21:16.420Z,2026-12-07T04:21:16.420Z
