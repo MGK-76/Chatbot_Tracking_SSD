@@ -1,0 +1,9 @@
+domain,method,resource_type,Requests
+count.perplexity.ai,POST,fetch,1
+frontend-cdn.perplexity.ai,GET,font,1
+pplx-next-static-public.perplexity.ai,GET,script,303
+suggest.perplexity.ai,POST,fetch,1
+www.perplexity.ai,GET,fetch,21
+www.perplexity.ai,POST,fetch,9
+www.perplexity.ai,POST,ping,2
+www.perplexity.ai,POST,xhr,1

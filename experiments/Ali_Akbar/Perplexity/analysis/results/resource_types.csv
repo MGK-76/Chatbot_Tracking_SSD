@@ -1,0 +1,7 @@
+Resource Type,Requests
+script,303
+fetch,52
+image,32
+xhr,5
+ping,2
+font,1
