@@ -1,0 +1,16 @@
+domain,method,resource_type,Requests
+auth.kimi.ai,POST,fetch,1
+avatar.kimi.ai,GET,image,1
+avatar.moonshot.cn,GET,image,3
+kimi-web-img.kimi.ai,GET,image,11
+notilo.kimi.ai,POST,xhr,1
+statics.kimi.ai,GET,fetch,1
+statics.kimi.ai,GET,image,6
+statics.kimi.ai,GET,script,230
+statics.kimi.ai,GET,stylesheet,82
+www.kimi.ai,GET,document,1
+www.kimi.ai,GET,fetch,1
+www.kimi.ai,GET,manifest,1
+www.kimi.ai,GET,other,2
+www.kimi.ai,POST,fetch,45
+www.kimi.ai,POST,xhr,1

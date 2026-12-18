@@ -1,0 +1,10 @@
+Resource Type,Requests
+script,237
+stylesheet,82
+fetch,58
+image,27
+xhr,7
+other,2
+document,1
+manifest,1
+ping,1

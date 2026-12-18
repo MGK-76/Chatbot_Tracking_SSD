@@ -229,3 +229,7 @@ tempCodeRunnerFile.py
 playwright/.cache/
 browser_profiles/
 user_data/
+
+# Browser profiles and session data
+**/browser_profile/
+**/browser_profiles/

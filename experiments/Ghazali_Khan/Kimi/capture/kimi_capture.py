@@ -1,4 +1,3 @@
-
 import csv
 import threading
 import sys
@@ -23,7 +22,7 @@ OUTPUT_FILE = (
     / "kimi_requests.csv"
 )
 
-START_URL = "https://www.kimi.com/"
+START_URL = "https://www.kimi.ai/en"
 DEBUG_URL = "http://127.0.0.1:9222"
 
 requests_captured = []
